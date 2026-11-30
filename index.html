@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LA CAJA DE POLLO | القائمة الرسمية</title>
+    <!-- استدعاء خط عربي وإنجليزي عصري -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+
+    <!-- الشريط العلوي -->
+    <header class="navbar">
+        <div class="logo-container">
+            <!-- شعار المحل المستوحى من الواجهة (ديك داخل صندوق) -->
+            <div class="brand-icon">
+                <svg viewBox="0 0 100 100" width="45" height="45">
+                    <circle cx="50" cy="50" r="46" fill="#111" stroke="#E51927" stroke-width="4"/>
+                    <!-- الصندوق المفتوح -->
+                    <polygon points="25,60 50,72 75,60 75,78 50,90 25,78" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+                    <line x1="50" y1="72" x2="50" y2="90" stroke="#FFFFFF" stroke-width="3"/>
+                    <!-- رأس الديك -->
+                    <path d="M40,58 C38,42 45,32 55,34 C62,36 62,48 58,58 Z" fill="#FFB81C"/>
+                    <!-- العرف الأحمر -->
+                    <path d="M45,32 C45,25 50,24 52,29 C54,23 60,25 58,33" fill="#E51927"/>
+                    <!-- المنقار -->
+                    <polygon points="60,40 68,43 60,46" fill="#FF6B00"/>
+                </svg>
+            </div>
+            <span class="brand-name">LA CAJA <span>DE</span> POLLO</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#pizza">قسم البيتزا</a></li>
+                <li><a href="#burgers">قسم البرغر</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- الواجهة الرئيسية (Hero Section) -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">الافتتاح الكبير - 2 ديسمبر</span>
+            <h1>LA CAJA <span>DE</span> POLLO</h1>
+            <p>مذاق الدجاج المقرمش، البيتزا الإيطالية، والبرغر الفاخر في مكان واحد</p>
+            <a href="#pizza" class="btn-primary">تصفح المنيو الآن</a>
+        </div>
+    </section>
+
+    <!-- قسم البيتزا (3 أنواع بسعر 800DA) -->
+    <section id="pizza" class="menu-section">
+        <div class="section-header">
+            <h2>قسم البيتزا <span>PIZZA</span></h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="menu-grid">
+            <!-- بيتزا 1 -->
+            <div class="menu-card">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="بيتزا بولو سبيسيال">
+                    <span class="price-tag">800 DA</span>
+                </div>
+                <div class="card-body">
+                    <h3>بيتزا بولو سبيسيال (Pollo Special)</h3>
+                    <p>صلصة طماطم طازجة، جبن موزاريلا، قطع دجاج متبلة على طريقة المحل الخاصة، فلفل حلو وزيتون.</p>
+                    <button class="order-btn">اطلب الآن</button>
+                </div>
+            </div>
+
+            <!-- بيتزا 2 -->
+            <div class="menu-card">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80" alt="بيتزا بيبروني">
+                    <span class="price-tag">800 DA</span>
+                </div>
+                <div class="card-body">
+                    <h3>بيتزا بيبروني المدخنة (Pepperoni)</h3>
+                    <p>طبقة غنية من جبن الموزاريلا الذائب مع شرائح البيبروني اللذيذة ولمسة من الأعشاب الإيطالية.</p>
+                    <button class="order-btn">اطلب الآن</button>
+                </div>
+            </div>
+
+            <!-- بيتزا 3 -->
+            <div class="menu-card">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80" alt="بيتزا كواترو فروماج">
+                    <span class="price-tag">800 DA</span>
+                </div>
+                <div class="card-body">
+                    <h3>بيتزا الأجبان الأربعة (4 Fromages)</h3>
+                    <p>مزيج فاخر من الموزاريلا، الشيدر، الغرويير، والجبن الأزرق لعشاق القوام الكريمي الغني.</p>
+                    <button class="order-btn">اطلب الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم البرغر (بسعر 550DA) -->
+    <section id="burgers" class="menu-section dark-alt">
+        <div class="section-header">
+            <h2>قسم البرغر <span>HAMBURGERS</span></h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="menu-grid">
+            <!-- برغر 1 -->
+            <div class="menu-card">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="كلاسيك بيف برغر">
+                    <span class="price-tag">550 DA</span>
+                </div>
+                <div class="card-body">
+                    <h3>كلاسيك تشيز برغر (Classic Cheese)</h3>
+                    <p>شريحة لحم بقري مشوية، جبن شيدر أمريكي، خس طازج، طماطم، وصلصة المحل السرية.</p>
+                    <button class="order-btn">اطلب الآن</button>
+                </div>
+            </div>
+
+            <!-- برغر 2 -->
+            <div class="menu-card">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1615297928064-24977384d0da?auto=format&fit=crop&w=600&q=80" alt="كرسبي تشيكن برغر">
+                    <span class="price-tag">550 DA</span>
+                </div>
+                <div class="card-body">
+                    <h3>كرسبي بولو برغر (Crispy Pollo)</h3>
+                    <p>صدر دجاج مقرمش بتتبيلة لا كاخا الذهبية، خس مقرمش، شريحة جبن، ومايونيز بالثوم.</p>
+                    <button class="order-btn">اطلب الآن</button>
+                </div>
+            </div>
+
+            <!-- برغر 3 -->
+            <div class="menu-card">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=600&q=80" alt="باربكيو برغر">
+                    <span class="price-tag">550 DA</span>
+                </div>
+                <div class="card-body">
+                    <h3>سموكي باربكيو برغر (Smoky BBQ)</h3>
+                    <p>لحم مشوي مع حلقات البصل المقرمشة، جبن مدخن، وصلصة الباربكيو الغنية.</p>
+                    <button class="order-btn">اطلب الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer>
+        <div class="footer-content">
+            <h3>LA CAJA <span>DE</span> POLLO</h3>
+            <p>كونوا في الموعد — ننتظركم لتجربة لا تُنسى!</p>
+            <p class="copyright">© 2026 جميع الحقوق محفوظة لمطعم La Caja De Pollo</p>
+        </div>
+    </footer>
+
+</body>
+</html>
