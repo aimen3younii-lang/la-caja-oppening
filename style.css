@@ -27,6 +27,7 @@ body {
 }
 
 .container {
+    
     width: 92%;
     max-width: 1240px;
     margin: 0 auto;
@@ -560,7 +561,29 @@ body {
   display: block;
   margin-bottom: 10px;
 }
-  
+  .menu-card {
+  background: #181818 !important;
+  background-color: #181818 !important;
+  border: 1px solid #2e2e2e !important;
+  border-radius: 10px !important;
+  padding: 10px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.menu-card img,
+.menu-img {
+  width: 100% !important;
+  height: 150px !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border-radius: 8px !important;
+  display: block !important;
+  margin: 0 auto 8px auto !important;
+}
 
 
    
