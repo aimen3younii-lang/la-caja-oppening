@@ -1,160 +1,308 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LA CAJA DE POLLO | القائمة الرسمية</title>
-    <!-- استدعاء خط عربي وإنجليزي عصري -->
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Oswald:wght@700&display=swap" rel="stylesheet">
-    <!-- ربط ملف التنسيق الخارجي -->
+    <title>La Caja de Pollo | El sabor en cada caja</title>
     <link rel="stylesheet" href="style.css">
-</head> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;700;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+</head>
 <body>
 
-    <!-- الشريط العلوي -->
+    <!-- Navbar -->
     <header class="navbar">
-        <div class="logo-container">
-            <!-- شعار المحل المستوحى من الواجهة (ديك داخل صندوق) -->
-            <div class="brand-icon">
-                <svg viewBox="0 0 100 100" width="45" height="45">
-                    <circle cx="50" cy="50" r="46" fill="#111" stroke="#E51927" stroke-width="4"/>
-                    <!-- الصندوق المفتوح -->
-                    <polygon points="25,60 50,72 75,60 75,78 50,90 25,78" fill="none" stroke="#FFFFFF" stroke-width="3"/>
-                    <line x1="50" y1="72" x2="50" y2="90" stroke="#FFFFFF" stroke-width="3"/>
-                    <!-- رأس الديك -->
-                    <path d="M40,58 C38,42 45,32 55,34 C62,36 62,48 58,58 Z" fill="#FFB81C"/>
-                    <!-- العرف الأحمر -->
-                    <path d="M45,32 C45,25 50,24 52,29 C54,23 60,25 58,33" fill="#E51927"/>
-                    <!-- المنقار -->
-                    <polygon points="60,40 68,43 60,46" fill="#FF6B00"/>
+        <div class="container nav-content">
+            <a href="#" class="brand">
+                <!-- Logo SVG مطابق لشعار الدجاجة في العلبة والتاج -->
+                <svg class="brand-logo" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Crown -->
+                    <polygon points="35,28 45,10 60,24 75,10 85,28" fill="none" stroke="#FFD000" stroke-width="4" stroke-linejoin="round"/>
+                    <!-- Box Back -->
+                    <polygon points="22,52 60,36 98,52 60,68" fill="#111" stroke="#FFD000" stroke-width="3"/>
+                    <!-- Rooster Head -->
+                    <path d="M44,58 C42,40 55,32 68,36 C78,40 80,52 74,62 Z" fill="#FFFFFF"/>
+                    <!-- Comb -->
+                    <path d="M52,35 C50,27 57,26 59,32 C61,26 68,27 66,35 Z" fill="#E31818"/>
+                    <!-- Beak -->
+                    <polygon points="75,44 88,48 75,53" fill="#FFD000"/>
+                    <!-- Eye -->
+                    <circle cx="66" cy="44" r="3" fill="#111111"/>
+                    <!-- Box Front -->
+                    <polygon points="22,52 60,68 60,104 22,86" fill="#141414" stroke="#FFD000" stroke-width="3.5" stroke-linejoin="round"/>
+                    <polygon points="98,52 60,68 60,104 98,86" fill="#0A0A0A" stroke="#FFD000" stroke-width="3.5" stroke-linejoin="round"/>
+                    <!-- Box Flaps -->
+                    <polygon points="22,52 10,62 46,78 60,68" fill="#141414" stroke="#FFD000" stroke-width="3" stroke-linejoin="round"/>
+                    <polygon points="98,52 110,62 74,78 60,68" fill="#0A0A0A" stroke="#FFD000" stroke-width="3" stroke-linejoin="round"/>
                 </svg>
-            </div>
-            <span class="brand-name">LA CAJA <span>DE</span> POLLO</span>
+                <div class="brand-text">
+                    <span class="white-txt">La Caja</span>
+                    <span class="red-txt">de Pollo</span>
+                </div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#caja-boxes">Caja Boxes</a>
+                <a href="#poutines">Poutines</a>
+                <a href="#parrilla">Parrilla</a>
+                <a href="#frites">Frites</a>
+                <a href="#burgers">Burgers</a>
+                <a href="#burger-boxes">Burger Boxes</a>
+            </nav>
+
+            <a href="#menu" class="btn-order">Voir le Menu</a>
         </div>
-        <nav>
-            <ul class="nav-links">
-                <li><a href="#home">الرئيسية</a></li>
-                <li><a href="#pizza">قسم البيتزا</a></li>
-                <li><a href="#burgers">قسم البرغر</a></li>
-            </ul>
-        </nav>
     </header>
 
-    <!-- الواجهة الرئيسية (Hero Section) -->
-    <section id="home" class="hero">
+    <!-- Hero Section -->
+    <section class="hero">
         <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <span class="badge">الافتتاح الكبير - 2 ديسمبر</span>
-            <h1>LA CAJA <span>DE</span> POLLO</h1>
-            <p>مذاق الدجاج المقرمش، البيتزا الإيطالية، والبرغر الفاخر في مكان واحد</p>
-            <a href="#pizza" class="btn-primary">تصفح المنيو الآن</a>
-        </div>
-    </section>
-
-    <!-- قسم البيتزا (3 أنواع بسعر 800DA) -->
-    <section id="pizza" class="menu-section">
-        <div class="section-header">
-            <h2>قسم البيتزا <span>PIZZA</span></h2>
-            <div class="underline"></div>
-        </div>
-
-        <div class="menu-grid">
-            <!-- بيتزا 1 -->
-            <div class="menu-card">
-                <div class="img-box">
-                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="بيتزا بولو سبيسيال">
-                    <span class="price-tag">800 DA</span>
+        <div class="container hero-grid">
+            <div class="hero-left">
+                <!-- Large Hero Logo -->
+                <div class="hero-logo-box">
+                    <svg class="hero-svg" viewBox="0 0 140 130" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Rays -->
+                        <line x1="25" y1="30" x2="15" y2="20" stroke="#FFD000" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="115" y1="30" x2="125" y2="20" stroke="#FFD000" stroke-width="4" stroke-linecap="round"/>
+                        <!-- Crown -->
+                        <polygon points="42,30 53,10 70,25 87,10 98,30" fill="none" stroke="#FFD000" stroke-width="4.5" stroke-linejoin="round"/>
+                        <!-- Box Back -->
+                        <polygon points="28,58 70,40 112,58 70,76" fill="#111" stroke="#FFD000" stroke-width="3.5"/>
+                        <!-- Rooster -->
+                        <path d="M52,65 C50,44 65,35 79,40 C90,44 92,58 85,69 Z" fill="#FFFFFF"/>
+                        <path d="M61,38 C59,29 67,28 69,35 C71,28 79,29 77,38 Z" fill="#E31818"/>
+                        <polygon points="87,48 102,53 87,59" fill="#FFD000"/>
+                        <circle cx="77" cy="48" r="3.5" fill="#111111"/>
+                        <!-- Box Front -->
+                        <polygon points="28,58 70,76 70,116 28,96" fill="#141414" stroke="#FFD000" stroke-width="4" stroke-linejoin="round"/>
+                        <polygon points="112,58 70,76 70,116 112,96" fill="#0A0A0A" stroke="#FFD000" stroke-width="4" stroke-linejoin="round"/>
+                        <!-- Flaps -->
+                        <polygon points="28,58 14,69 54,87 70,76" fill="#141414" stroke="#FFD000" stroke-width="3.5" stroke-linejoin="round"/>
+                        <polygon points="112,58 126,69 86,87 70,76" fill="#0A0A0A" stroke="#FFD000" stroke-width="3.5" stroke-linejoin="round"/>
+                    </svg>
                 </div>
-                <div class="card-body">
-                    <h3>بيتزا بولو سبيسيال (Pollo Special)</h3>
-                    <p>صلصة طماطم طازجة، جبن موزاريلا، قطع دجاج متبلة على طريقة المحل الخاصة، فلفل حلو وزيتون.</p>
-                    <button class="order-btn">اطلب الآن</button>
-                </div>
-            </div>
-
-            <!-- بيتزا 2 -->
-            <div class="menu-card">
-                <div class="img-box">
-                    <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80" alt="بيتزا بيبروني">
-                    <span class="price-tag">800 DA</span>
-                </div>
-                <div class="card-body">
-                    <h3>بيتزا بيبروني المدخنة (Pepperoni)</h3>
-                    <p>طبقة غنية من جبن الموزاريلا الذائب مع شرائح البيبروني اللذيذة ولمسة من الأعشاب الإيطالية.</p>
-                    <button class="order-btn">اطلب الآن</button>
+                <h1 class="hero-title">
+                    <span>La Caja</span>
+                    <span class="red-highlight">de Pollo</span>
+                </h1>
+                <p class="hero-slogan">El sabor en cada caja</p>
+                <p class="hero-sub">Poulet croustillant, poutines généreuses, burgers gourmands et poulet entier grillé à la parrilla.</p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn-primary">Découvrir la Carte</a>
+                    <span class="badge-taste">👑 Goûtez la différence !</span>
                 </div>
             </div>
 
-            <!-- بيتزا 3 -->
-            <div class="menu-card">
-                <div class="img-box">
-                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80" alt="بيتزا كواترو فروماج">
-                    <span class="price-tag">800 DA</span>
-                </div>
-                <div class="card-body">
-                    <h3>بيتزا الأجبان الأربعة (4 Fromages)</h3>
-                    <p>مزيج فاخر من الموزاريلا، الشيدر، الغرويير، والجبن الأزرق لعشاق القوام الكريمي الغني.</p>
-                    <button class="order-btn">اطلب الآن</button>
+            <div class="hero-right">
+                <div class="featured-dish-card">
+                    <span class="special-tag">Spécialité Maison</span>
+                    <h2>Poulet Entier à la Parrilla</h2>
+                    <p>1 poulet entier grillé au feu, servi avec frites croustillantes + votre sauce au choix.</p>
+                    <div class="flame-divider"></div>
+                    <span class="tag-pill">🔥 Grillé à la perfection</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- قسم البرغر (بسعر 550DA) -->
-    <section id="burgers" class="menu-section dark-alt">
-        <div class="section-header">
-            <h2>قسم البرغر <span>HAMBURGERS</span></h2>
-            <div class="underline"></div>
-        </div>
+    <!-- Main Menu Section -->
+    <main id="menu" class="menu-wrapper">
 
-        <div class="menu-grid">
-            <!-- برغر 1 -->
-            <div class="menu-card">
-                <div class="img-box">
-                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="كلاسيك بيف برغر">
-                    <span class="price-tag">550 DA</span>
+        <!-- 1. CAJA BOXES -->
+        <section id="caja-boxes" class="menu-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="rays-left">彡</span>
+                    <h2>Caja Boxes</h2>
+                    <span class="rays-right">ミ</span>
                 </div>
-                <div class="card-body">
-                    <h3>كلاسيك تشيز برغر (Classic Cheese)</h3>
-                    <p>شريحة لحم بقري مشوية، جبن شيدر أمريكي، خس طازج، طماطم، وصلصة المحل السرية.</p>
-                    <button class="order-btn">اطلب الآن</button>
+
+                <div class="grid-3">
+                    <article class="menu-card">
+                        <div class="card-badge">Box</div>
+                        <h3>Caja Classic</h3>
+                        <p>Riz, poulet croustillant, sauce blanche, oignons frits.</p>
+                    </article>
+
+                    <article class="menu-card highlight-border">
+                        <div class="card-badge hot">Spicy</div>
+                        <h3>Caja Spicy</h3>
+                        <p>Riz, poulet croustillant, sauce piquante, oignons frits.</p>
+                    </article>
+
+                    <article class="menu-card">
+                        <div class="card-badge sweet">Sweet</div>
+                        <h3>Caja Sweet</h3>
+                        <p>Riz, poulet croustillant, sauce blanche, sauce sweet chili.</p>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <!-- برغر 2 -->
-            <div class="menu-card">
-                <div class="img-box">
-                    <img src="https://images.unsplash.com/photo-1615297928064-24977384d0da?auto=format&fit=crop&w=600&q=80" alt="كرسبي تشيكن برغر">
-                    <span class="price-tag">550 DA</span>
+        <!-- 2. POUTINES & PARRILLA -->
+        <section id="poutines" class="menu-section alt-bg">
+            <div class="container split-layout">
+                <!-- Poutines -->
+                <div class="split-col">
+                    <div class="section-header">
+                        <span class="rays-left">彡</span>
+                        <h2>Poutines</h2>
+                        <span class="rays-right">ミ</span>
+                    </div>
+
+                    <div class="grid-2">
+                        <article class="menu-card">
+                            <h3>Caja Crispy</h3>
+                            <p>Frites, poulet croustillant, fromage, sauce blanche, oignons frits, sauce gravy.</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <h3>Caja Mexicain</h3>
+                            <p>Frites, poulet épicé, fromage, jalapeños, maïs, sauce mexicaine, sauce chipotle.</p>
+                        </article>
+                    </div>
                 </div>
-                <div class="card-body">
-                    <h3>كرسبي بولو برغر (Crispy Pollo)</h3>
-                    <p>صدر دجاج مقرمش بتتبيلة لا كاخا الذهبية، خس مقرمش، شريحة جبن، ومايونيز بالثوم.</p>
-                    <button class="order-btn">اطلب الآن</button>
+
+                <!-- Poulet Entier à la Parrilla -->
+                <div id="parrilla" class="split-col parrilla-box">
+                    <div class="section-header">
+                        <span class="rays-left">彡</span>
+                        <h2>Poulet Entier à la Parrilla</h2>
+                        <span class="rays-right">ミ</span>
+                    </div>
+                    <div class="parrilla-content">
+                        <p class="parrilla-main">1 poulet entier grillé</p>
+                        <ul class="parrilla-list">
+                            <li>+ Frites maison croustillantes</li>
+                            <li>+ Votre sauce au choix</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <!-- برغر 3 -->
-            <div class="menu-card">
-                <div class="img-box">
-                    <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=600&q=80" alt="باربكيو برغر">
-                    <span class="price-tag">550 DA</span>
+        <!-- 3. FRITES & SUPPLÉMENTS -->
+        <section id="frites" class="menu-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="rays-left">彡</span>
+                    <h2>Frites</h2>
+                    <span class="rays-right">ミ</span>
                 </div>
-                <div class="card-body">
-                    <h3>سموكي باربكيو برغر (Smoky BBQ)</h3>
-                    <p>لحم مشوي مع حلقات البصل المقرمشة، جبن مدخن، وصلصة الباربكيو الغنية.</p>
-                    <button class="order-btn">اطلب الآن</button>
+
+                <div class="frites-grid">
+                    <div class="frites-card">
+                        <h3>Barquette de frites</h3>
+                        <p>Choisissez votre format :</p>
+                        <div class="sizes-row">
+                            <span class="size-badge">S</span>
+                            <span class="size-badge">M</span>
+                            <span class="size-badge">L</span>
+                            <span class="size-badge">XL</span>
+                        </div>
+                    </div>
+
+                    <div class="supplements-card">
+                        <div class="supp-title">Suppléments</div>
+                        <div class="supp-items">
+                            <div class="supp-pill">🧀 Gouda</div>
+                            <div class="supp-pill">🧀 Cheddar</div>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- تذييل الصفحة -->
-    <footer>
-        <div class="footer-content">
-            <h3>LA CAJA <span>DE</span> POLLO</h3>
-            <p>كونوا في الموعد — ننتظركم لتجربة لا تُنسى!</p>
-            <p class="copyright">© 2026 جميع الحقوق محفوظة لمطعم La Caja De Pollo</p>
+        <!-- 4. BURGERS -->
+        <section id="burgers" class="menu-section alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="rays-left">彡</span>
+                    <h2>Burgers</h2>
+                    <span class="rays-right">ミ</span>
+                </div>
+
+                <div class="grid-5">
+                    <article class="menu-card">
+                        <h3>Caja Chicken</h3>
+                        <p>Poulet croustillant, salade, tomate, cheddar, sauce maison.</p>
+                    </article>
+
+                    <article class="menu-card">
+                        <h3>Caja Spicy</h3>
+                        <p>Poulet épicé, salade, jalapeños, cheddar, sauce piquante.</p>
+                    </article>
+
+                    <article class="menu-card highlight-border">
+                        <div class="card-badge">Double</div>
+                        <h3>Caja Double</h3>
+                        <p>Double poulet, double cheddar, salade, sauce maison.</p>
+                    </article>
+
+                    <article class="menu-card">
+                        <h3>Caja Mexican</h3>
+                        <p>Poulet, cheddar, jalapeños, sauce mexicaine.</p>
+                    </article>
+
+                    <article class="menu-card">
+                        <h3>Caja Creamy</h3>
+                        <p>Poulet, cheddar, sauce champignons, oignons frits.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. BURGER BOXES -->
+        <section id="burger-boxes" class="menu-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="rays-left">彡</span>
+                    <h2>Burger Boxes</h2>
+                    <span class="rays-right">ミ</span>
+                </div>
+
+                <div class="grid-2">
+                    <article class="menu-card box-combo">
+                        <div class="combo-header">
+                            <h3>Caja Box Classic</h3>
+                            <div class="sizes-row">
+                                <span class="size-badge">X</span>
+                                <span class="size-badge">XL</span>
+                                <span class="size-badge">XXL</span>
+                                <span class="size-badge">XXXL</span>
+                            </div>
+                        </div>
+                        <p class="combo-desc">Burger classique + frites + <strong>2 tenders</strong></p>
+                    </article>
+
+                    <article class="menu-card box-combo highlight-border">
+                        <div class="combo-header">
+                            <h3>Caja Box Spicy</h3>
+                            <div class="sizes-row">
+                                <span class="size-badge">X</span>
+                                <span class="size-badge">XL</span>
+                                <span class="size-badge">XXL</span>
+                                <span class="size-badge">XXXL</span>
+                            </div>
+                        </div>
+                        <p class="combo-desc">Burger épicé + frites + <strong>2 tenders</strong></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="white-txt">La Caja</span> <span class="red-txt">de Pollo</span>
+                <p class="footer-slogan">El sabor en cada caja — Goûtez la différence !</p>
+            </div>
+            <p class="copyright">&copy; 2026 La Caja de Pollo. Tous droits réservés.</p>
         </div>
     </footer>
 
