@@ -572,13 +572,13 @@ body {
   box-sizing: border-box !important;
 }
 
- .menu-card img,
+.menu-card img,
 .menu-img {
   width: 100% !important;
   height: auto !important;
-  aspect-ratio: 1 / 1 !important;
-  object-fit: contain !important;
-  background-color: #111111 !important;
+  aspect-ratio: 4 / 3 !important;
+  object-fit: cover !important;
+  object-position: center top !important;
   border-radius: 8px !important;
   display: block !important;
   margin: 0 auto 8px auto !important;
