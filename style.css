@@ -27,7 +27,6 @@ body {
 }
 
 .container {
-    
     width: 92%;
     max-width: 1240px;
     margin: 0 auto;
@@ -244,103 +243,60 @@ body {
     font-size: 0.85rem;
 }
 
-/* Menu Sections */
+/* Menu Section */
 .menu-section {
-    padding: 60px 0;
-}
-
-.alt-bg {
-    background: linear-gradient(180deg, rgba(160, 12, 12, 0.16) 0%, rgba(10, 10, 10, 0.95) 100%);
-    border-top: 1px solid rgba(255, 208, 0, 0.2);
-    border-bottom: 1px solid rgba(255, 208, 0, 0.2);
-}
-
-.section-header {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
-    margin-bottom: 36px;
-    text-align: center;
-}
-
-.section-header h2 {
-    font-family: 'Permanent Marker', cursive;
-    font-size: 2.3rem;
-    color: var(--text-white);
-    text-shadow: 0 3px 12px rgba(217, 22, 22, 0.85);
-}
-
-.rays-left, .rays-right {
-    color: var(--yellow-gold);
-    font-size: 1.8rem;
-    font-weight: 900;
-}
-
-/* Grids */
-.grid-2 {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
-}
-
-.grid-3 {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.grid-5 {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 18px;
-}
-
-/* Menu Cards */.menu-section {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 20px 15px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 16px;
 }
 
 .category-block {
-  margin-bottom: 30px;
+    margin-bottom: 36px;
 }
 
 .category-title {
-  margin-bottom: 14px;
-  padding-bottom: 6px;
-  border-bottom: 2px solid #e11d2a;
+    font-family: 'Permanent Marker', cursive;
+    font-size: 1.8rem;
+    color: var(--text-white);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--red-primary);
 }
 
 .menu-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
 }
 
 .menu-card {
-  background: #181818; /* خلفية داكنة بدلاً من الأبيض */
-  border: 1px solid #2e2e2e;
-  border-radius: 10px;
-  padding: 10px;
-  text-align: center;
-  height: auto; /* يمنع الفراغ الزائد أسفل الصورة */
+    background: #181818;
+    border: 1px solid #2e2e2e;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    height: auto;
+    min-height: 0;
+    box-sizing: border-box;
 }
 
+.menu-card img,
 .menu-img {
-  width: 100%;
-  height: 140px; /* حجم أصغر وأرتب على الحاسوب */
-  object-fit: cover;
-  border-radius: 8px;
-  display: block;
-  margin: 0 auto 8px auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    background-color: #111111;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto 8px auto;
 }
 
 .menu-card h3 {
-  margin: 4px 0 0 0;
-  font-size: 15px;
-  color: #ffffff;
-}}
+    margin: 4px 0 0 0;
+    font-size: 15px;
+    color: #ffffff;
+}
 
 .menu-card p {
     color: var(--text-muted);
@@ -508,81 +464,13 @@ body {
     .hero-grid, .split-layout, .frites-grid {
         grid-template-columns: 1fr;
     }
-    .grid-5 {
-        grid-template-columns: repeat(2, 1fr);
-    }
 }
 
 @media (max-width: 680px) {
     .nav-links {
         display: none;
     }
-    .grid-3, .grid-2, .grid-5 {
-        grid-template-columns: 1fr;
-    }
     .hero-title {
         font-size: 2.7rem;
     }
 }
-.menu-section {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 24px 16px;
-}
-
-.category-block {
-  margin-bottom: 36px;
-}
-
-.category-title {
-  margin-bottom: 16px;
-  padding-bottom: 8px;
-  border-bottom: 2px solid #e0e0e0;
-}
-
-.menu-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.menu-card {
-  border: 1px solid #eee;
-  border-radius: 12px;
-  padding: 12px;
-  background: #fff;
-}
-
-.menu-img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  border-radius: 8px;
-  display: block;
-  margin-bottom: 10px;
-}
-  .menu-card {
-  background: #181818 !important;
-  background-color: #181818 !important;
-  border: 1px solid #2e2e2e !important;
-  border-radius: 10px !important;
-  padding: 10px !important;
-  height: auto !important;
-  min-height: 0 !important;
-  box-sizing: border-box !important;
-}
-
-.menu-card img,
-.menu-img {
-  width: 100% !important;
-  height: auto !important;
-  aspect-ratio: 4 / 3 !important;
-  object-fit: cover !important;
-  object-position: center top !important;
-  border-radius: 8px !important;
-  display: block !important;
-  margin: 0 auto 8px auto !important;
-}
-
-
-   
