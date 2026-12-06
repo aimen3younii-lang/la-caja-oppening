@@ -262,7 +262,10 @@ body {
     padding-bottom: 8px;
     border-bottom: 2px solid var(--red-primary);
 }
-
+.category-block {
+    margin-bottom: 36px;
+    scroll-margin-top: 85px;
+}
 .menu-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
